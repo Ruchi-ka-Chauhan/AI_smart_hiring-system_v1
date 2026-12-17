@@ -1,21 +1,40 @@
-# Environment
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
-# Python
-__pycache__/
-*.pyc
+# Node dependencies
+node_modules/
 
-# Virtual environment
+# React build
+frontend/dist/
+
+# Python virtual environments
 venv/
-.env/
+.venv/
+env/
 
-# Streamlit
-.streamlit/
+# Python cache
+__pycache__/
+*.py[cod]
 
-# Temporary files
+# Uploaded resumes and private documents
+Backend/uploads/*
+!Backend/uploads/.gitkeep
 *.pdf
-*.txt
 
-# IDE
+# Logs
+*.log
+
+# IDE and OS files
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.sqlite
+*.db
+
+AI_services.zip
